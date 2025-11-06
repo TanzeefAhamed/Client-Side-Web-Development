@@ -1,0 +1,8 @@
+{
+    "images": [
+      { "filename": "image06.jpg", "displayTimeMs": 2000 },
+      { "filename": "image07.jpg", "displayTimeMs": 2500 },
+      { "filename": "image08.jpg", "displayTimeMs": 3000 }
+    ]
+  }
+  
