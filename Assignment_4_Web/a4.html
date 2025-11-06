@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4 - Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1>Form Registration</h1>
+            <p>Enter your details below</p>
+        </header>
+
+        <form id="userForm">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="postalCode">Postal Code (A0A0A0):</label>
+            <input type="text" id="postalCode" required>
+
+            <label for="province">Province:</label>
+            <select id="province" required>
+                <option value="">Select</option>
+                <option value="QC">QC</option>
+                <option value="ON">ON</option>
+                <option value="MN">MN</option>
+                <option value="SK">SK</option>
+                <option value="AB">AB</option>
+                <option value="BC">BC</option>
+            </select>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" required>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <footer>
+            <p>&copy;Tanzeef Ahamed | Student ID: 301457295 | Centennial College 2025</p>
+        </footer>
+    </div>
+
+    <script src="a4-301457295.js"></script>
+</body>
+</html>
