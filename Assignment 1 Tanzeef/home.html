@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interest Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="301457295.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>USD/CAD Interest Calculator</h1>
+        <form id="calculator">
+            <label for="currency">Currency:</label>
+            <select id="currency" name="currency" required>
+                <option value="CAD">CAD</option>
+                <option value="USD">USD</option>
+            </select>
+
+            <label for="Initial">Initial Amount:</label>
+            <input type="number" id="Initial" name="Initial" required>
+
+            <label for="rate">Interest Rate (%):</label>
+            <input type="number" id="rate" name="rate" required>
+
+            <label for="time">Period (years):</label>
+            <input type="number" id="time" name="time" required>
+            <button type="button" onclick="calculateInterest()">Calculate</button>
+
+        </form>
+        <div id="result">
+            <p id="total-interest"></p>
+            <p id="final-balance"></p>
+        </div>
+    </div>
+</body>
+<footer>
+    <p>Created by: Tanzeef Ahamed</p>
+</html>
